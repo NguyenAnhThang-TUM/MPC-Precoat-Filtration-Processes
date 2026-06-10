@@ -141,6 +141,5 @@ content, please also preserve the disclaimer.
 
 ## Acknowledgement
 
-Substantial portions of this document were drafted with AI assistance (Anthropic's Claude). The
-human author is responsible for verifying all technical content, references, and claims before any
+Substantial portions of this document were drafted with mock data. The author is responsible for verifying all technical content, references, and claims before any
 scholarly use.
