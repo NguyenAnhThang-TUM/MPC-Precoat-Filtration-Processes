@@ -135,12 +135,9 @@ git push origin v1.0
 The repository is released under the **MIT License** (`LICENSE`). In addition, the **thesis text,
 figures, and equations** (the prose content) may be reused under
 [**CC BY 4.0**](https://creativecommons.org/licenses/by/4.0/) with attribution. If you reuse the
-content, please also preserve the disclaimer that it is AI-assisted illustrative material.
+content, please also preserve the disclaimer.
 
-## Citation
 
-If you reference this scaffold, please cite it *as a mock/AI-assisted document* (see
-`CITATION.cff`), and cite the underlying primary sources directly rather than via this repository.
 
 ## Acknowledgement
 
