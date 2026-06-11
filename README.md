@@ -118,7 +118,6 @@ git commit -m "Initial commit: precoat-filtration digital-twin/MPC monograph (mo
 gh repo create precoat-filtration-mpc --public --source=. --remote=origin --push
 # …or manually, after creating an empty repo on github.com:
 git branch -M main
-git remote add origin https://github.com/<your-username>/<repo>.git
 git push -u origin main
 ```
 
