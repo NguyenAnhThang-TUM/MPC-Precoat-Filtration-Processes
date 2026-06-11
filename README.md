@@ -7,7 +7,7 @@ estimation, economic MPC, and a stability/performance theory for the cyclic proc
 
 ---
 
-## ⚠️ Important: what this is (and is not)
+##  Important: what this is (and is not)
 
 > **This is an illustrative "mock" thesis — an educational scaffold, not peer-reviewed
 > research.** Please read before reusing any part of it.
